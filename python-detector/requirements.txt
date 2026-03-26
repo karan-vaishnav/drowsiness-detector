@@ -1,0 +1,8 @@
+# Python dependencies
+mediapipe==0.10.20
+# mediapipe 0.10.20 on Windows/Python 3.12 expects NumPy < 2 and ships with
+# OpenCV contrib wheels, so we pin compatible versions.
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+websockets>=11.0
+scipy>=1.11.0
